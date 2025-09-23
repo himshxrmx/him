@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class Timetable</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f8ff;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    th, td {
+      border: 1px solid #aaa;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background-color: #34495e;
+      color: white;
+    }
+    tr:nth-child(even) {
+      background-color: #ecf0f1;
+    }
+    .break {
+      background-color: #ffeaa7;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Class Timetable</h1>
+  <table>
+    <tr>
+      <th>Period</th>
+      <th>Time</th>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+      <th>Friday</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>8:50 - 9:35</td>
+      <td>FSD</td>
+      <td>MATHS</td>
+      <td>DS</td>
+      <td>DSTL</td>
+      <td>COA</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>9:35 - 10:20</td>
+      <td>MATHS</td>
+      <td>DS</td>
+      <td>COA</td>
+      <td>FSD</td>
+      <td>DSTL</td>
+    </tr>
+    <tr class="break">
+      <td>Break</td>
+      <td>10:30 - 10:40</td>
+      <td colspan="5">Short Break</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>10:40 - 11:30</td>
+      <td>DS</td>
+      <td>COA</td>
+      <td>FSD</td>
+      <td>MATHS</td>
+      <td>LAB</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>11:30 - 12:20</td>
+      <td>DSTL</td>
+      <td>FSD</td>
+      <td>LAB</td>
+      <td>DS</td>
+      <td>PYTHON</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>12:20 - 1:10</td>
+      <td>COA</td>
+      <td>LAB</td>
+      <td>PYTHON</td>
+      <td>DOMAIN</td>
+      <td>FSD</td>
+    </tr>
+    <tr class="break">
+      <td>Lunch</td>
+      <td>1:10 - 2:00</td>
+      <td colspan="5">Lunch Break</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>2:00 - 2:50</td>
+      <td>LAB</td>
+      <td>DOMAIN</td>
+      <td>DSTL</td>
+      <td>PYTHON</td>
+      <td>DS</td>
+    </tr>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>2:50 - 3:40</td>
+      <td>PYTHON</td>
+      <td>DSTL</td>
+      <td>DOMAIN</td>
+      <td>COA</td>
+      <td>MATHS</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>3:40 - 4:30</td>
+      <td>DOMAIN</td>
+      <td>PYTHON</td>
+      <td>MATHS</td>
+      <td>LAB</td>
+      <td>FSD</td>
+    </tr>
+  </table>
+</body>
+</html>
